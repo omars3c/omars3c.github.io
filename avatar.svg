@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">
-  <g fill="none" stroke="#eb441a" stroke-width="3.2" stroke-linecap="round" transform="rotate(24 18 18)">
-    <path d="M6 22v-6a12 12 0 0 1 24 0v6M9 29q2-4 2-13a7 7 0 0 1 14 0q0 9-3 14M15 32q4-8 3-16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <path fill="#080d0b" d="M0 0h32v32H0z"/>
+  <g id="side">
+    <path fill="#6ce740" d="M16 2h-5v1H9v2H7v3H6v3H5v3H4v4H3v4h2v2h2v1H5v2H3v3h13z"/>
+    <path fill="#24512b" d="M16 3h-5v2H9v2H8v4H7v3H6v3H5v4h2v2h3v2H7v2H5v3h11z"/>
+    <path fill="#0a120f" d="M16 7h-3v2h-2v2H9v3H7v3H6v3h2v2h2v2h2v2H9v2H7v2h9z"/>
+    <path fill="#a4fc74" d="M16 11h-4v1h-2v2H9v5h1v2h2v3h1v-2h1v2h1v-2h1z"/>
+    <path fill="#0a120f" d="M10 15h2v1h3v2h-1v1h-3v-1h-1zM15 19h1v2h-2v-1h1z"/>
+    <path fill="#498843" d="M12 12h2v1h-2zM9 19h2v1h1v1h-2zM11 27h2v1h2v1h-2v-1h-2z"/>
   </g>
+  <use href="#side" transform="translate(32) scale(-1 1)"/>
 </svg>
